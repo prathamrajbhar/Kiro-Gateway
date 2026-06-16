@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 # Kiro Gateway
-# https://github.com/jwadow/kiro-gateway
+# https://github.com/prathamrajbhar/Kiro-Gateway
 # Copyright (C) 2025 Jwadow
 #
 # This program is free software: you can redistribute it and/or modify
@@ -765,7 +765,7 @@ def print_startup_banner(host: str, port: int) -> None:
     print()
     print(f"  {DIM}{'─' * 48}{RESET}")
     print(f"  {WHITE}💬 Found a bug? Need help? Have questions?{RESET}")
-    print(f"  {YELLOW}➜  https://github.com/jwadow/kiro-gateway/issues{RESET}")
+    print(f"  {YELLOW}➜  https://github.com/prathamrajbhar/Kiro-Gateway/issues{RESET}")
     print(f"  {DIM}{'─' * 48}{RESET}")
     print()
 

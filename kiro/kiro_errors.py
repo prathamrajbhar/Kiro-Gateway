@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 # Kiro Gateway
-# https://github.com/jwadow/kiro-gateway
+# https://github.com/prathamrajbhar/Kiro-Gateway
 # Copyright (C) 2025 Jwadow
 #
 # This program is free software: you can redistribute it and/or modify
@@ -117,7 +117,7 @@ def enhance_kiro_error(error_json: Dict[str, Any]) -> KiroErrorInfo:
         # Generic 400 error
         user_message = (
             "Kiro API rejected the request. If problem persists, open issue with info and attached debug logs at:"
-            "https://github.com/jwadow/kiro-gateway/issues"
+            "https://github.com/prathamrajbhar/Kiro-Gateway/issues"
         )
 
     # Future error enhancements can be added here:

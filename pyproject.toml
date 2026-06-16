@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
-authors = [{ name = "Jwadow" }]
+authors = [{ name = "prathamrajbhar" }]
 keywords = ["kiro", "amazon-q", "codewhisperer", "openai", "anthropic", "proxy", "gateway"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -42,9 +42,9 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jwadow/kiro-gateway"
-Repository = "https://github.com/jwadow/kiro-gateway"
-Issues = "https://github.com/jwadow/kiro-gateway/issues"
+Homepage = "https://github.com/prathamrajbhar/Kiro-Gateway"
+Repository = "https://github.com/prathamrajbhar/Kiro-Gateway"
+Issues = "https://github.com/prathamrajbhar/Kiro-Gateway/issues"
 
 [project.scripts]
 kiro-gateway = "main:main"

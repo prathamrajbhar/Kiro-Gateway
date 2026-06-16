@@ -6,7 +6,7 @@
 
 [🇬🇧 English](../../README.md) • [🇷🇺 Русский](../ru/README.md) • 🇨🇳 中文 • [🇪🇸 Español](../es/README.md) • [🇮🇩 Indonesia](../id/README.md) • [🇧🇷 Português](../pt/README.md) • [🇯🇵 日本語](../ja/README.md) • [🇰🇷 한국어](../ko/README.md)
 
-由 [@Jwadow](https://github.com/jwadow) 用 ❤️ 制作
+由 [@prathamrajbhar](https://github.com/prathamrajbhar) 用 ❤️ 制作
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -84,7 +84,7 @@
 
 ```bash
 # 克隆仓库（需要 Git）
-git clone https://github.com/Jwadow/kiro-gateway.git
+git clone https://github.com/prathamrajbhar/Kiro-Gateway.git
 cd kiro-gateway
 
 # 或下载 ZIP：Code → Download ZIP → 解压 → 打开 kiro-gateway 文件夹
@@ -349,7 +349,7 @@ ACCOUNT_SYSTEM=true
 
 ```bash
 # 1. 克隆并配置
-git clone https://github.com/Jwadow/kiro-gateway.git
+git clone https://github.com/prathamrajbhar/Kiro-Gateway.git
 cd kiro-gateway
 cp .env.example .env
 # 使用您的凭据编辑 .env
@@ -373,7 +373,7 @@ docker run -d \
   -e PROXY_API_KEY="my-super-secret-password-123" \
   -e REFRESH_TOKEN="your_refresh_token" \
   --name kiro-gateway \
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>
@@ -389,7 +389,7 @@ docker run -d \
   -e KIRO_CREDS_FILE=/home/kiro/.aws/sso/cache/kiro-auth-token.json \
   -e PROXY_API_KEY="my-super-secret-password-123" \
   --name kiro-gateway \
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 **Windows (PowerShell):**
@@ -400,7 +400,7 @@ docker run -d `
   -e KIRO_CREDS_FILE=/home/kiro/.aws/sso/cache/kiro-auth-token.json `
   -e PROXY_API_KEY="my-super-secret-password-123" `
   --name kiro-gateway `
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>
@@ -409,7 +409,7 @@ docker run -d `
 <summary>🔹 使用 .env 文件</summary>
 
 ```bash
-docker run -d -p 8000:8000 --env-file .env --name kiro-gateway ghcr.io/jwadow/kiro-gateway:latest
+docker run -d -p 8000:8000 --env-file .env --name kiro-gateway ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>

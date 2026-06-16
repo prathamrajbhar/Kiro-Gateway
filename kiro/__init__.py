@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 # Kiro Gateway
-# https://github.com/jwadow/kiro-gateway
+# https://github.com/prathamrajbhar/Kiro-Gateway
 # Copyright (C) 2025 Jwadow
 #
 # This program is free software: you can redistribute it and/or modify
@@ -41,7 +41,7 @@ Modules:
 # This allows changing the version in only one place
 from kiro.config import APP_VERSION as __version__
 
-__author__ = "Jwadow"
+__author__ = "prathamrajbhar"
 
 # Main components for convenient import
 from kiro.auth import KiroAuthManager

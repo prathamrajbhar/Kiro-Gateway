@@ -6,7 +6,7 @@
 
 [🇬🇧 English](../../README.md) • [🇷🇺 Русский](../ru/README.md) • [🇨🇳 中文](../zh/README.md) • [🇪🇸 Español](../es/README.md) • [🇮🇩 Indonesia](../id/README.md) • [🇧🇷 Português](../pt/README.md) • [🇯🇵 日本語](../ja/README.md) • 🇰🇷 한국어
 
-[@Jwadow](https://github.com/jwadow)가 ❤️를 담아 제작
+[@prathamrajbhar](https://github.com/prathamrajbhar)가 ❤️를 담아 제작
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -84,7 +84,7 @@
 
 ```bash
 # 저장소 클론 (Git 필요)
-git clone https://github.com/Jwadow/kiro-gateway.git
+git clone https://github.com/prathamrajbhar/Kiro-Gateway.git
 cd kiro-gateway
 
 # 또는 ZIP 다운로드: Code → Download ZIP → 압축 해제 → kiro-gateway 폴더 열기
@@ -349,7 +349,7 @@ ACCOUNT_SYSTEM=true
 
 ```bash
 # 1. 클론 및 설정
-git clone https://github.com/Jwadow/kiro-gateway.git
+git clone https://github.com/prathamrajbhar/Kiro-Gateway.git
 cd kiro-gateway
 cp .env.example .env
 # .env를 자격 증명으로 편집
@@ -373,7 +373,7 @@ docker run -d \
   -e PROXY_API_KEY="my-super-secret-password-123" \
   -e REFRESH_TOKEN="your_refresh_token" \
   --name kiro-gateway \
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>
@@ -389,7 +389,7 @@ docker run -d \
   -e KIRO_CREDS_FILE=/home/kiro/.aws/sso/cache/kiro-auth-token.json \
   -e PROXY_API_KEY="my-super-secret-password-123" \
   --name kiro-gateway \
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 **Windows (PowerShell):**
@@ -400,7 +400,7 @@ docker run -d `
   -e KIRO_CREDS_FILE=/home/kiro/.aws/sso/cache/kiro-auth-token.json `
   -e PROXY_API_KEY="my-super-secret-password-123" `
   --name kiro-gateway `
-  ghcr.io/jwadow/kiro-gateway:latest
+  ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>
@@ -409,7 +409,7 @@ docker run -d `
 <summary>🔹 .env 파일 사용</summary>
 
 ```bash
-docker run -d -p 8000:8000 --env-file .env --name kiro-gateway ghcr.io/jwadow/kiro-gateway:latest
+docker run -d -p 8000:8000 --env-file .env --name kiro-gateway ghcr.io/prathamrajbhar/Kiro-Gateway:latest
 ```
 
 </details>
